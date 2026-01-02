@@ -1,6 +1,8 @@
-# Device frame
+# Device frame (Fork of [@michielvaneerd/device-frame](https://github.com/michielvaneerd/device-frame))
 
 Adds a device frame to simulator screenshots in a directory in portrait and landscape orientation.
+
+Forked to expose API.
 
 Currently supports many different iPhones and iPads and the Google Pixel 5. See for all supported devices the [device-frame.json](./src/device-frame.json) file.
 
@@ -8,7 +10,7 @@ Currently supports many different iPhones and iPads and the Google Pixel 5. See 
 
 Install with:
 
-`npm i -g @michielvaneerd/device-frame`
+`npm i -g @evemawrey/device-frame`
 
 Download the device frames from the following locations:
 
